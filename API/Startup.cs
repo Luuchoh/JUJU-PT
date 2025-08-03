@@ -3,11 +3,12 @@ using DataAccess;
 using DataAccess.Data;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
-using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using Swashbuckle.AspNetCore.Swagger;
+using Microsoft.Extensions.Hosting;
+using Microsoft.OpenApi.Models;
+using System.Threading.Tasks;
 
 namespace ProjectAPI.API
 {
@@ -20,61 +21,70 @@ namespace ProjectAPI.API
 
         public IConfiguration Configuration { get; }
 
-        // This method gets called by the runtime. Use this method to add services to the container.
         public void ConfigureServices(IServiceCollection services)
         {
-            //Servicios                      
-            services.AddScoped<JujuTestContext, JujuTestContext>();
-            services.AddScoped<BaseService<Customer>, BaseService<Customer>>();
-            services.AddScoped<BaseModel<Customer>, BaseModel<Customer>>();
-            services.AddScoped<BaseService<Post>, BaseService<Post>>();            
-            services.AddScoped<BaseModel<Post>, BaseModel<Post>>();
+            // Configuración de CORS
+            services.AddCors(options =>
+            {
+                options.AddDefaultPolicy(builder =>
+                {
+                    builder.AllowAnyOrigin()
+                           .AllowAnyMethod()
+                           .AllowAnyHeader();
+                });
+            });
 
-
-            //Agregar cadena de conexion al contexto
+            // Configuración de la base de datos
             services.AddDbContext<JujuTestContext>(options =>
                 options.UseSqlServer(Configuration.GetConnectionString("Development")));
 
+            // Registrar servicios de negocio
+            services.AddScoped<BaseService<Customer>, BaseService<Customer>>();
+            services.AddScoped<BaseModel<Customer>, BaseModel<Customer>>();
+            services.AddScoped<BaseService<Post>, BaseService<Post>>();
+            services.AddScoped<BaseModel<Post>, BaseModel<Post>>();
 
-            services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_1);
-
-
-            // ======== CONFIGURACIÓN DE SWAGGER =========
+            // Configuración de Swagger
             services.AddSwaggerGen(c =>
             {
-                c.SwaggerDoc("v1", new Info { Title = "TestAPI", Version = "v1" });
+                c.SwaggerDoc("v1", new OpenApiInfo { Title = "Juju API", Version = "v1" });
             });
-            services.AddHttpContextAccessor();
-            services.AddSession();
+
+            // Configuración de controladores
+            services.AddControllers();
         }
 
-
-        // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
-        public void Configure(IApplicationBuilder app, IHostingEnvironment env)
+        public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
         {
             if (env.IsDevelopment())
             {
                 app.UseDeveloperExceptionPage();
+                app.UseSwagger();
+                app.UseSwaggerUI(c => 
+                {
+                    c.SwaggerEndpoint("/swagger/v1/swagger.json", "Juju API v1");
+                    c.RoutePrefix = "swagger";
+                });
             }
 
-            // ======== CONFIGURACIÓN DE SWAGGER =========
-            app.UseSwagger();
-            app.UseSwaggerUI(c =>
+            app.UseRouting();
+            
+            // Usar CORS
+            app.UseCors();
+
+            app.UseAuthorization();
+
+            app.UseEndpoints(endpoints =>
             {
-                string swaggerJsonBasePath = string.IsNullOrWhiteSpace(c.RoutePrefix) ? "." : "..";
-                c.SwaggerEndpoint($"{swaggerJsonBasePath}/swagger/v1/swagger.json", "TestAPI v1");
+                endpoints.MapControllers();
+                
+                // Ruta por defecto a Swagger
+                endpoints.MapGet("/", async context =>
+                {
+                    context.Response.Redirect("/swagger");
+                    await Task.CompletedTask;
+                });
             });
-
-            app.UseCors(options => options
-                .AllowAnyOrigin()
-                .AllowAnyMethod()
-                .AllowAnyHeader());
-
-            app.UseAuthentication();
-
-
-            app.UseSession();
-            app.UseMvc();
         }
     }
 }

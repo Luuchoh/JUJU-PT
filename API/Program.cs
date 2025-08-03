@@ -1,37 +1,54 @@
-﻿using Microsoft.AspNetCore;
-using Microsoft.AspNetCore.Hosting;
+﻿using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Hosting;
-using Microsoft.Extensions.Logging.Console;
 using Serilog;
 using System;
 using System.IO;
+using Microsoft.Extensions.DependencyInjection;
+using DataAccess.Data;
 
 namespace ProjectAPI.API
 {
     public class Program
     {
-        public static IConfiguration Configuration { get; } = new ConfigurationBuilder()
-            .SetBasePath(Directory.GetCurrentDirectory())
-            .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
-            .AddJsonFile($"appsettings.{Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT") ?? "Production"}.json", optional: true)
-            .Build();
-
         public static void Main(string[] args)
         {
+            // Configuración básica de Serilog para consola
             Log.Logger = new LoggerConfiguration()
-                .ReadFrom.Configuration(Configuration)
-                .CreateLogger();      
+                .MinimumLevel.Debug()
+                .WriteTo.Console()
+                .WriteTo.File("logs/log-.txt", rollingInterval: RollingInterval.Day)
+                .CreateLogger();
 
             try
             {
-                Log.Warning("Host starting...");
+                Log.Information("Iniciando la aplicación...");
+                var host = CreateHostBuilder(args).Build();
+                
+                // Verificar la base de datos
+                using (var scope = host.Services.CreateScope())
+                {
+                    var services = scope.ServiceProvider;
+                    try
+                    {
+                        var context = services.GetRequiredService<JujuTestContext>();
+                        Log.Information("Probando conexión a la base de datos...");
+                        var canConnect = context.Database.CanConnect();
+                        Log.Information("Conexión a la base de datos: {0}", canConnect ? "ÉXITO" : "FALLIDA");
+                    }
+                    catch (Exception ex)
+                    {
+                        Log.Error(ex, "Error al conectar con la base de datos");
+                        throw;
+                    }
+                }
 
-                BuildWebHost(args).Run();
+                host.Run();
             }
             catch (Exception ex)
             {
-                Log.Fatal(ex, "Host terminated unexpectedly");
+                Log.Fatal(ex, "Error fatal al iniciar la aplicación");
+                throw;
             }
             finally
             {
@@ -39,11 +56,14 @@ namespace ProjectAPI.API
             }
         }
 
-        public static IWebHost BuildWebHost(string[] args) =>
-            WebHost.CreateDefaultBuilder(args)
-                   .UseStartup<Startup>()
-                   .UseConfiguration(Configuration)
-                   .UseSerilog()
-                   .Build();
+        public static IHostBuilder CreateHostBuilder(string[] args) =>
+            Host.CreateDefaultBuilder(args)
+                .UseSerilog()
+                .ConfigureWebHostDefaults(webBuilder =>
+                {
+                    webBuilder
+                        .UseStartup<Startup>()
+                        .UseUrls("http://localhost:5000");
+                });
     }
 }
