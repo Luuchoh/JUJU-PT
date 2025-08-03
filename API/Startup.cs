@@ -9,6 +9,8 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.OpenApi.Models;
 using System.Threading.Tasks;
+using FluentValidation;
+using API.Validators;
 
 namespace ProjectAPI.API
 {
@@ -44,13 +46,22 @@ namespace ProjectAPI.API
             services.AddScoped<BaseService<Post>, BaseService<Post>>();
             services.AddScoped<BaseModel<Post>, BaseModel<Post>>();
 
+            
+
+            // Registrar validadores
+            services.AddScoped<IValidator<Post>, PostValidator>();
+
             // Configuración de Swagger
             services.AddSwaggerGen(c =>
             {
                 c.SwaggerDoc("v1", new OpenApiInfo { Title = "Juju API", Version = "v1" });
             });
 
-            // Configuración de controladores
+            // Add authentication and authorization
+            services.AddAuthentication();
+            services.AddAuthorization();
+
+            // Add controllers
             services.AddControllers();
         }
 

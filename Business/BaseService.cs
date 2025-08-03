@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Linq.Expressions;
+using System.Threading.Tasks;
 
 namespace Business
 {
@@ -24,6 +25,14 @@ namespace Business
         public virtual IQueryable<TEntity> GetAll()
         {
             return _BaseModel.GetAll;
+        }
+
+        /// <summary>
+        /// Obtiene una entidad por su ID de forma asíncrona
+        /// </summary>
+        public virtual TEntity GetById(object id)
+        {
+            return _BaseModel.FindById(id);
         }
 
         /// <summary>
