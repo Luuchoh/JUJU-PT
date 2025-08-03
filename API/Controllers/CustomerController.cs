@@ -4,6 +4,7 @@ using System;
 using System.Linq;
 using System.Threading.Tasks;
 using CustomerEntity = DataAccess.Data.Customer;
+using PostEntity = DataAccess.Data.Post;
 
 namespace API.Controllers
 {
@@ -12,10 +13,12 @@ namespace API.Controllers
     public class CustomerController : ControllerBase
     {
         private readonly BaseService<CustomerEntity> _customerService;
-        
-        public CustomerController(BaseService<CustomerEntity> customerService)
+        private readonly BaseService<PostEntity> _postService;
+            
+        public CustomerController(BaseService<CustomerEntity> customerService, BaseService<PostEntity> postService)
         {
             _customerService = customerService;
+            _postService = postService;
         }
 
         [HttpGet]
@@ -88,9 +91,19 @@ namespace API.Controllers
         {
             try
             {
-                var customer = _customerService.GetAll().FirstOrDefault(c => c.CustomerId == id);
+                var customer = _customerService.GetById(id);
                 if (customer == null)
                     return NotFound("Cliente no encontrado");
+
+                // Get all posts for this customer and delete them
+                var posts = _postService.GetAll().Where(p => p.CustomerId == id).ToList();
+                foreach (var post in posts)
+                {
+                    _postService.Delete(post);
+                }
+                
+                // Save changes after deleting all posts
+                _postService.SaveChanges();
 
                 var deletedCustomer = _customerService.Delete(customer);
                 return Ok(deletedCustomer);
