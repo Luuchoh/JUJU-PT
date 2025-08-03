@@ -13,7 +13,7 @@ using System.Collections.Generic;
 namespace API.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/v1/[controller]")]
     public class PostController : ControllerBase
     {
         private readonly BaseService<PostEntity> _postService;

@@ -9,7 +9,7 @@ using PostEntity = DataAccess.Data.Post;
 namespace API.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/v1/[controller]")]
     public class CustomerController : ControllerBase
     {
         private readonly BaseService<CustomerEntity> _customerService;

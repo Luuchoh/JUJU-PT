@@ -7722,3 +7722,736 @@ SELECT 1
 2025-08-03 18:36:12.882 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - null null
 2025-08-03 18:36:12.892 -05:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
 2025-08-03 18:36:12.969 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 87.6937ms
+2025-08-03 18:43:31.568 -05:00 [INF] Iniciando la aplicación...
+2025-08-03 18:43:33.165 -05:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-08-03 18:43:33.279 -05:00 [INF] Probando conexión a la base de datos...
+2025-08-03 18:43:33.833 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:43:33.857 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:43:33.928 -05:00 [DBG] Created DbConnection. (65ms).
+2025-08-03 18:43:33.952 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:35.380 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:35.385 -05:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-08-03 18:43:35.389 -05:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (4ms).
+2025-08-03 18:43:35.390 -05:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (8ms).
+2025-08-03 18:43:35.395 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-08-03 18:43:35.414 -05:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-08-03 18:43:35.415 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:35.421 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (3ms).
+2025-08-03 18:43:35.422 -05:00 [INF] Conexión a la base de datos: ÉXITO
+2025-08-03 18:43:35.423 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:43:35.425 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:35.425 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:43:35.429 -05:00 [DBG] Hosting starting
+2025-08-03 18:43:35.468 -05:00 [INF] User profile is available. Using 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-08-03 18:43:35.487 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-164e323a-ed40-4302-b625-cee145258cb5.xml'.
+2025-08-03 18:43:35.491 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-20c96765-b401-47ec-9084-e2948760555c.xml'.
+2025-08-03 18:43:35.492 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-27ef1333-abe9-4522-94b4-d60a4095e1bf.xml'.
+2025-08-03 18:43:35.493 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-60342b1e-e27b-451e-9f9f-f75202686e5e.xml'.
+2025-08-03 18:43:35.494 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-61db3819-b6bc-404c-88a9-36ae8584098f.xml'.
+2025-08-03 18:43:35.494 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-70dc93f4-a14b-46f2-aa9a-6791b4cdc411.xml'.
+2025-08-03 18:43:35.495 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-8abf71bb-464e-4a0e-87f7-b495cf79de46.xml'.
+2025-08-03 18:43:35.496 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-8eba49a7-33f2-4eee-aaec-01246f98b02f.xml'.
+2025-08-03 18:43:35.496 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-8f84a765-8633-410c-8fa4-e13def6a9a29.xml'.
+2025-08-03 18:43:35.497 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-a189f6e2-8637-4806-8939-8d734ebbaedd.xml'.
+2025-08-03 18:43:35.498 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-b42f6993-740c-49c1-8037-a924be75a42d.xml'.
+2025-08-03 18:43:35.498 -05:00 [DBG] Reading data from file 'C:\Users\luis.hernandez\AppData\Local\ASP.NET\DataProtection-Keys\key-fc7eebfe-9b26-41dd-acf4-905d4e72f1b9.xml'.
+2025-08-03 18:43:35.502 -05:00 [DBG] Found key {164e323a-ed40-4302-b625-cee145258cb5}.
+2025-08-03 18:43:35.506 -05:00 [DBG] Found key {20c96765-b401-47ec-9084-e2948760555c}.
+2025-08-03 18:43:35.507 -05:00 [DBG] Found key {27ef1333-abe9-4522-94b4-d60a4095e1bf}.
+2025-08-03 18:43:35.507 -05:00 [DBG] Found key {60342b1e-e27b-451e-9f9f-f75202686e5e}.
+2025-08-03 18:43:35.507 -05:00 [DBG] Found key {61db3819-b6bc-404c-88a9-36ae8584098f}.
+2025-08-03 18:43:35.507 -05:00 [DBG] Found key {70dc93f4-a14b-46f2-aa9a-6791b4cdc411}.
+2025-08-03 18:43:35.507 -05:00 [DBG] Found key {8abf71bb-464e-4a0e-87f7-b495cf79de46}.
+2025-08-03 18:43:35.507 -05:00 [DBG] Found key {8eba49a7-33f2-4eee-aaec-01246f98b02f}.
+2025-08-03 18:43:35.508 -05:00 [DBG] Found key {8f84a765-8633-410c-8fa4-e13def6a9a29}.
+2025-08-03 18:43:35.508 -05:00 [DBG] Found key {a189f6e2-8637-4806-8939-8d734ebbaedd}.
+2025-08-03 18:43:35.508 -05:00 [DBG] Found key {b42f6993-740c-49c1-8037-a924be75a42d}.
+2025-08-03 18:43:35.508 -05:00 [DBG] Found key {fc7eebfe-9b26-41dd-acf4-905d4e72f1b9}.
+2025-08-03 18:43:35.513 -05:00 [DBG] Considering key {60342b1e-e27b-451e-9f9f-f75202686e5e} with expiration date 2025-10-31 17:43:35Z as default key.
+2025-08-03 18:43:35.517 -05:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=2.1.1.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-08-03 18:43:35.518 -05:00 [DBG] Decrypting secret element using Windows DPAPI.
+2025-08-03 18:43:35.520 -05:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=2.1.1.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-08-03 18:43:35.522 -05:00 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2025-08-03 18:43:35.523 -05:00 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2025-08-03 18:43:35.524 -05:00 [DBG] Using key {60342b1e-e27b-451e-9f9f-f75202686e5e} as the default key.
+2025-08-03 18:43:35.525 -05:00 [DBG] Key ring with default key {60342b1e-e27b-451e-9f9f-f75202686e5e} was loaded during application startup.
+2025-08-03 18:43:35.530 -05:00 [DBG] Middleware loaded
+2025-08-03 18:43:35.532 -05:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16491 B).
+2025-08-03 18:43:35.533 -05:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-08-03 18:43:35.627 -05:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-08-03 18:43:35.717 -05:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-08-03 18:43:35.723 -05:00 [DBG] Loaded hosting startup assembly API
+2025-08-03 18:43:35.724 -05:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-08-03 18:43:35.724 -05:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-08-03 18:43:35.724 -05:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-08-03 18:43:35.783 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_vs/browserLink - null null
+2025-08-03 18:43:35.783 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-03 18:43:35.829 -05:00 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2025-08-03 18:43:35.838 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_framework/aspnetcore-browser-refresh.js - 200 16491 application/javascript; charset=utf-8 66.0175ms
+2025-08-03 18:43:35.913 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/_vs/browserLink - 200 null text/javascript; charset=UTF-8 145.7954ms
+2025-08-03 18:43:35.961 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-03 18:43:35.961 -05:00 [INF] Hosting environment: Development
+2025-08-03 18:43:35.961 -05:00 [INF] Content root path: C:\Users\luis.hernandez\Desktop\PT\JUJU\ProjectAPI\API
+2025-08-03 18:43:35.962 -05:00 [DBG] Hosting started
+2025-08-03 18:43:35.997 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - null null
+2025-08-03 18:43:36.003 -05:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-08-03 18:43:36.136 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 139.7865ms
+2025-08-03 18:43:55.124 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Customer - null null
+2025-08-03 18:43:55.158 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Customer'
+2025-08-03 18:43:55.161 -05:00 [DBG] Endpoint 'API.Controllers.CustomerController.GetAll (API)' with route pattern 'api/v1/Customer' is valid for the request path '/api/v1/Customer'
+2025-08-03 18:43:55.162 -05:00 [DBG] Request matched endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:55.166 -05:00 [INF] Executing endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:55.185 -05:00 [INF] Route matched with {action = "GetAll", controller = "Customer"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller API.Controllers.CustomerController (API).
+2025-08-03 18:43:55.186 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:43:55.186 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:43:55.186 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:43:55.186 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:43:55.187 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:43:55.189 -05:00 [DBG] Executing controller factory for controller API.Controllers.CustomerController (API)
+2025-08-03 18:43:55.202 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:43:55.203 -05:00 [DBG] Executed controller factory for controller API.Controllers.CustomerController (API)
+2025-08-03 18:43:55.207 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:43:55.208 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:43:55.208 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:43:55.208 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:43:55.209 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:43:55.209 -05:00 [INF] Executing OkObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Customer, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:43:55.252 -05:00 [DBG] Compiling query expression: 
+'DbSet<Customer>()'
+2025-08-03 18:43:55.470 -05:00 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<Customer>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Customer.CustomerId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Customer.Name (string) MaxLength(500), 1] }
+        SELECT c.CustomerId, c.Name
+        FROM Customer AS c) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Customer.CustomerId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Customer.Name (string) MaxLength(500), 1] }
+        SELECT c.CustomerId, c.Name
+        FROM Customer AS c, 
+        False, 
+        new HashSet<string>(
+            new string[]{ }, 
+            StringComparer.Ordinal
+        )
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        Customer entity;
+        entity = 
+        {
+            MaterializationContext materializationContext1;
+            IEntityType entityType1;
+            Customer instance1;
+            InternalEntityEntry entry1;
+            bool hasNullKey1;
+            materializationContext1 = new MaterializationContext(
+                [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                queryContext.Context
+            );
+            instance1 = default(Customer);
+            entry1 = queryContext.TryGetEntry(
+                key: [LIFTABLE Constant: Key: Customer.CustomerId PK | Resolver: c => c.Dependencies.Model.FindEntityType("DataAccess.Data.Customer").FindPrimaryKey()], 
+                keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                throwOnNullKey: True, 
+                hasNullKey: hasNullKey1);
+            !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+            {
+                entityType1 = entry1.EntityType;
+                return instance1 = (Customer)entry1.Entity;
+            } : 
+            {
+                ISnapshot shadowSnapshot1;
+                shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                entityType1 = [LIFTABLE Constant: EntityType: Customer | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("DataAccess.Data.Customer")];
+                instance1 = switch (entityType1)
+                {
+                    case [LIFTABLE Constant: EntityType: Customer | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("DataAccess.Data.Customer")]: 
+                        {
+                            return 
+                            {
+                                Customer instance;
+                                instance = new Customer();
+                                instance.<CustomerId>k__BackingField = dataReader.GetInt32(0);
+                                instance.<Name>k__BackingField = dataReader.IsDBNull(1) ? default(string) : dataReader.GetString(1);
+                                (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                    context: materializationContext1.Context, 
+                                    entity: instance, 
+                                    queryTrackingBehavior: TrackAll, 
+                                    structuralType: [LIFTABLE Constant: EntityType: Customer | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("DataAccess.Data.Customer")]) : default(void);
+                                return instance;
+                            }}
+                    default: 
+                        default(Customer)
+                }
+                ;
+                entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                    entityType: entityType1, 
+                    entity: instance1, 
+                    snapshot: shadowSnapshot1);
+                return instance1;
+            } : default(void);
+            return instance1;
+        };
+        return entity;
+    }, 
+    contextType: DataAccess.Data.JujuTestContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2025-08-03 18:43:55.511 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:43:55.512 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:43:55.514 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:55.516 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:55.516 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:43:55.516 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:43:55.516 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:43:55.517 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CustomerId], [c].[Name]
+FROM [Customer] AS [c]
+2025-08-03 18:43:55.541 -05:00 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CustomerId], [c].[Name]
+FROM [Customer] AS [c]
+2025-08-03 18:43:55.580 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:55.594 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:55.594 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:55.594 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:55.594 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:55.594 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:55.599 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:55.601 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 58ms reading results.
+2025-08-03 18:43:55.603 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:55.603 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:43:55.608 -05:00 [INF] Executed action API.Controllers.CustomerController.GetAll (API) in 418.9552ms
+2025-08-03 18:43:55.608 -05:00 [INF] Executed endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:55.611 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:43:55.613 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:55.613 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:43:55.614 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Customer - 200 null application/json; charset=utf-8 490.3412ms
+2025-08-03 18:43:56.482 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Customer - null null
+2025-08-03 18:43:56.483 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Customer'
+2025-08-03 18:43:56.483 -05:00 [DBG] Endpoint 'API.Controllers.CustomerController.GetAll (API)' with route pattern 'api/v1/Customer' is valid for the request path '/api/v1/Customer'
+2025-08-03 18:43:56.483 -05:00 [DBG] Request matched endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:56.484 -05:00 [INF] Executing endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:56.484 -05:00 [INF] Route matched with {action = "GetAll", controller = "Customer"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller API.Controllers.CustomerController (API).
+2025-08-03 18:43:56.484 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:43:56.484 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:43:56.484 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:43:56.484 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:43:56.484 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:43:56.484 -05:00 [DBG] Executing controller factory for controller API.Controllers.CustomerController (API)
+2025-08-03 18:43:56.547 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:43:56.548 -05:00 [DBG] Executed controller factory for controller API.Controllers.CustomerController (API)
+2025-08-03 18:43:56.549 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:43:56.549 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:43:56.549 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:43:56.549 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:43:56.549 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:43:56.549 -05:00 [INF] Executing OkObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Customer, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:43:56.551 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:43:56.551 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:43:56.551 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:56.551 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:56.551 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:43:56.551 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:43:56.551 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:43:56.551 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CustomerId], [c].[Name]
+FROM [Customer] AS [c]
+2025-08-03 18:43:56.560 -05:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CustomerId], [c].[Name]
+FROM [Customer] AS [c]
+2025-08-03 18:43:56.561 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:56.561 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:56.561 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:56.561 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:56.562 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:56.562 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:56.563 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:56.563 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 2ms reading results.
+2025-08-03 18:43:56.563 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:56.564 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:43:56.564 -05:00 [INF] Executed action API.Controllers.CustomerController.GetAll (API) in 79.9183ms
+2025-08-03 18:43:56.565 -05:00 [INF] Executed endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:56.565 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:43:56.565 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:56.566 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:43:56.566 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Customer - 200 null application/json; charset=utf-8 83.7327ms
+2025-08-03 18:43:57.189 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Customer - null null
+2025-08-03 18:43:57.190 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Customer'
+2025-08-03 18:43:57.190 -05:00 [DBG] Endpoint 'API.Controllers.CustomerController.GetAll (API)' with route pattern 'api/v1/Customer' is valid for the request path '/api/v1/Customer'
+2025-08-03 18:43:57.190 -05:00 [DBG] Request matched endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:57.190 -05:00 [INF] Executing endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:57.191 -05:00 [INF] Route matched with {action = "GetAll", controller = "Customer"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller API.Controllers.CustomerController (API).
+2025-08-03 18:43:57.191 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:43:57.191 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:43:57.191 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:43:57.191 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:43:57.191 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:43:57.191 -05:00 [DBG] Executing controller factory for controller API.Controllers.CustomerController (API)
+2025-08-03 18:43:57.194 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:43:57.195 -05:00 [DBG] Executed controller factory for controller API.Controllers.CustomerController (API)
+2025-08-03 18:43:57.195 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:43:57.195 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:43:57.195 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:43:57.195 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:43:57.195 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:43:57.195 -05:00 [INF] Executing OkObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Customer, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:43:57.196 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:43:57.196 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:43:57.196 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:57.197 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:57.197 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:43:57.197 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:43:57.197 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:43:57.197 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CustomerId], [c].[Name]
+FROM [Customer] AS [c]
+2025-08-03 18:43:57.198 -05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CustomerId], [c].[Name]
+FROM [Customer] AS [c]
+2025-08-03 18:43:57.199 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:57.199 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:57.199 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:57.199 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:57.200 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:57.200 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Customer' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:43:57.200 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:57.200 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 2ms reading results.
+2025-08-03 18:43:57.201 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:57.201 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:43:57.201 -05:00 [INF] Executed action API.Controllers.CustomerController.GetAll (API) in 9.8259ms
+2025-08-03 18:43:57.201 -05:00 [INF] Executed endpoint 'API.Controllers.CustomerController.GetAll (API)'
+2025-08-03 18:43:57.202 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:43:57.202 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:43:57.202 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:43:57.202 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Customer - 200 null application/json; charset=utf-8 12.594ms
+2025-08-03 18:44:11.345 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Post - application/json 0
+2025-08-03 18:44:11.345 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Post'
+2025-08-03 18:44:11.346 -05:00 [DBG] Endpoint 'API.Controllers.PostController.GetAll (API)' with route pattern 'api/v1/Post' is valid for the request path '/api/v1/Post'
+2025-08-03 18:44:11.346 -05:00 [DBG] Request matched endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:11.346 -05:00 [INF] Executing endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:11.349 -05:00 [INF] Route matched with {action = "GetAll", controller = "Post"}. Executing controller action with signature System.Linq.IQueryable`1[DataAccess.Data.Post] GetAll() on controller API.Controllers.PostController (API).
+2025-08-03 18:44:11.349 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:44:11.349 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:44:11.349 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:44:11.349 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:44:11.349 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:44:11.349 -05:00 [DBG] Executing controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:11.350 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:44:11.371 -05:00 [DBG] Executed controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:11.372 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:44:11.372 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:44:11.372 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:44:11.372 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:44:11.372 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:44:11.372 -05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Post, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:44:11.413 -05:00 [DBG] Compiling query expression: 
+'DbSet<Post>()'
+2025-08-03 18:44:11.417 -05:00 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<Post>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Post.PostId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Post.Body (string) MaxLength(500), 1], [Property: Post.Category (string) MaxLength(500), 2], [Property: Post.CustomerId (int) Required, 3], [Property: Post.Title (string) MaxLength(500), 4], [Property: Post.Type (int) Required, 5] }
+        SELECT p.PostId, p.Body, p.Category, p.CustomerId, p.Title, p.Type
+        FROM Post AS p) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Post.PostId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Post.Body (string) MaxLength(500), 1], [Property: Post.Category (string) MaxLength(500), 2], [Property: Post.CustomerId (int) Required, 3], [Property: Post.Title (string) MaxLength(500), 4], [Property: Post.Type (int) Required, 5] }
+        SELECT p.PostId, p.Body, p.Category, p.CustomerId, p.Title, p.Type
+        FROM Post AS p, 
+        False, 
+        new HashSet<string>(
+            new string[]{ }, 
+            StringComparer.Ordinal
+        )
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        Post entity;
+        entity = 
+        {
+            MaterializationContext materializationContext1;
+            IEntityType entityType1;
+            Post instance1;
+            InternalEntityEntry entry1;
+            bool hasNullKey1;
+            materializationContext1 = new MaterializationContext(
+                [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                queryContext.Context
+            );
+            instance1 = default(Post);
+            entry1 = queryContext.TryGetEntry(
+                key: [LIFTABLE Constant: Key: Post.PostId PK | Resolver: c => c.Dependencies.Model.FindEntityType("DataAccess.Data.Post").FindPrimaryKey()], 
+                keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                throwOnNullKey: True, 
+                hasNullKey: hasNullKey1);
+            !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+            {
+                entityType1 = entry1.EntityType;
+                return instance1 = (Post)entry1.Entity;
+            } : 
+            {
+                ISnapshot shadowSnapshot1;
+                shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                entityType1 = [LIFTABLE Constant: EntityType: Post | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("DataAccess.Data.Post")];
+                instance1 = switch (entityType1)
+                {
+                    case [LIFTABLE Constant: EntityType: Post | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("DataAccess.Data.Post")]: 
+                        {
+                            return 
+                            {
+                                Post instance;
+                                instance = new Post();
+                                instance.<PostId>k__BackingField = dataReader.GetInt32(0);
+                                instance.<Body>k__BackingField = dataReader.IsDBNull(1) ? default(string) : dataReader.GetString(1);
+                                instance.<Category>k__BackingField = dataReader.IsDBNull(2) ? default(string) : dataReader.GetString(2);
+                                instance.<CustomerId>k__BackingField = dataReader.GetInt32(3);
+                                instance.<Title>k__BackingField = dataReader.IsDBNull(4) ? default(string) : dataReader.GetString(4);
+                                instance.<Type>k__BackingField = dataReader.GetInt32(5);
+                                (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                    context: materializationContext1.Context, 
+                                    entity: instance, 
+                                    queryTrackingBehavior: TrackAll, 
+                                    structuralType: [LIFTABLE Constant: EntityType: Post | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("DataAccess.Data.Post")]) : default(void);
+                                return instance;
+                            }}
+                    default: 
+                        default(Post)
+                }
+                ;
+                entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                    entityType: entityType1, 
+                    entity: instance1, 
+                    snapshot: shadowSnapshot1);
+                return instance1;
+            } : default(void);
+            return instance1;
+        };
+        return entity;
+    }, 
+    contextType: DataAccess.Data.JujuTestContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2025-08-03 18:44:11.419 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:44:11.419 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:44:11.419 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:11.419 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:11.419 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:44:11.419 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:11.419 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:11.419 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:11.423 -05:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:11.427 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.440 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.440 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.441 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.441 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.441 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.441 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.441 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.442 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.442 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.442 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.442 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:11.443 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:11.443 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 19ms reading results.
+2025-08-03 18:44:11.443 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:11.444 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:44:11.444 -05:00 [INF] Executed action API.Controllers.PostController.GetAll (API) in 94.9609ms
+2025-08-03 18:44:11.444 -05:00 [INF] Executed endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:11.445 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:44:11.445 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:11.445 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:44:11.445 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Post - 200 null application/json; charset=utf-8 100.5822ms
+2025-08-03 18:44:12.582 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Post - application/json 0
+2025-08-03 18:44:12.582 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Post'
+2025-08-03 18:44:12.582 -05:00 [DBG] Endpoint 'API.Controllers.PostController.GetAll (API)' with route pattern 'api/v1/Post' is valid for the request path '/api/v1/Post'
+2025-08-03 18:44:12.582 -05:00 [DBG] Request matched endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:12.582 -05:00 [INF] Executing endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:12.582 -05:00 [INF] Route matched with {action = "GetAll", controller = "Post"}. Executing controller action with signature System.Linq.IQueryable`1[DataAccess.Data.Post] GetAll() on controller API.Controllers.PostController (API).
+2025-08-03 18:44:12.583 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:44:12.583 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:44:12.583 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:44:12.583 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:44:12.583 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:44:12.583 -05:00 [DBG] Executing controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:12.584 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:44:12.585 -05:00 [DBG] Executed controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:12.585 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:44:12.586 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:44:12.586 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:44:12.586 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:44:12.586 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:44:12.586 -05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Post, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:44:12.586 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:44:12.586 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:44:12.586 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:12.586 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:12.586 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:44:12.586 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:12.587 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:12.587 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:12.589 -05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:12.590 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.590 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.590 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.590 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.591 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.591 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.591 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.591 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.591 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.591 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.591 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.592 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:12.592 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:12.593 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 3ms reading results.
+2025-08-03 18:44:12.593 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:12.593 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:44:12.594 -05:00 [INF] Executed action API.Controllers.PostController.GetAll (API) in 10.9843ms
+2025-08-03 18:44:12.594 -05:00 [INF] Executed endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:12.595 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:44:12.595 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:12.595 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:44:12.595 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Post - 200 null application/json; charset=utf-8 14.0509ms
+2025-08-03 18:44:13.040 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Post - application/json 0
+2025-08-03 18:44:13.040 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Post'
+2025-08-03 18:44:13.040 -05:00 [DBG] Endpoint 'API.Controllers.PostController.GetAll (API)' with route pattern 'api/v1/Post' is valid for the request path '/api/v1/Post'
+2025-08-03 18:44:13.041 -05:00 [DBG] Request matched endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.041 -05:00 [INF] Executing endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.041 -05:00 [INF] Route matched with {action = "GetAll", controller = "Post"}. Executing controller action with signature System.Linq.IQueryable`1[DataAccess.Data.Post] GetAll() on controller API.Controllers.PostController (API).
+2025-08-03 18:44:13.041 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:44:13.041 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:44:13.041 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:44:13.041 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:44:13.041 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:44:13.041 -05:00 [DBG] Executing controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.043 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:44:13.044 -05:00 [DBG] Executed controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.044 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:44:13.044 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:44:13.044 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:44:13.044 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:44:13.044 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:44:13.044 -05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Post, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:44:13.045 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:44:13.045 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:44:13.045 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.045 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.045 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:44:13.045 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.045 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.046 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.048 -05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.050 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.050 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.050 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.050 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.050 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.050 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.050 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.051 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.051 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.051 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.051 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.051 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.052 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.052 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 2ms reading results.
+2025-08-03 18:44:13.052 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.052 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:44:13.053 -05:00 [INF] Executed action API.Controllers.PostController.GetAll (API) in 11.8504ms
+2025-08-03 18:44:13.053 -05:00 [INF] Executed endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.054 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:44:13.054 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.054 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:44:13.054 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Post - 200 null application/json; charset=utf-8 14.2185ms
+2025-08-03 18:44:13.354 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Post - application/json 0
+2025-08-03 18:44:13.354 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Post'
+2025-08-03 18:44:13.354 -05:00 [DBG] Endpoint 'API.Controllers.PostController.GetAll (API)' with route pattern 'api/v1/Post' is valid for the request path '/api/v1/Post'
+2025-08-03 18:44:13.354 -05:00 [DBG] Request matched endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.354 -05:00 [INF] Executing endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.354 -05:00 [INF] Route matched with {action = "GetAll", controller = "Post"}. Executing controller action with signature System.Linq.IQueryable`1[DataAccess.Data.Post] GetAll() on controller API.Controllers.PostController (API).
+2025-08-03 18:44:13.354 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:44:13.354 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:44:13.354 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:44:13.355 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:44:13.355 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:44:13.355 -05:00 [DBG] Executing controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.356 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:44:13.356 -05:00 [DBG] Executed controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.357 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:44:13.357 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:44:13.357 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:44:13.357 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:44:13.357 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:44:13.357 -05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Post, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:44:13.357 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:44:13.357 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:44:13.357 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.357 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.358 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:44:13.358 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.358 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.358 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.359 -05:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.361 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.362 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.362 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.362 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.362 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.362 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.362 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.362 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.363 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.363 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.363 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.363 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.364 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.364 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 4ms reading results.
+2025-08-03 18:44:13.364 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.364 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:44:13.365 -05:00 [INF] Executed action API.Controllers.PostController.GetAll (API) in 10.047ms
+2025-08-03 18:44:13.365 -05:00 [INF] Executed endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.367 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:44:13.367 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.368 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:44:13.368 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Post - application/json 0
+2025-08-03 18:44:13.369 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Post - 200 null application/json; charset=utf-8 14.9254ms
+2025-08-03 18:44:13.369 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Post'
+2025-08-03 18:44:13.369 -05:00 [DBG] Endpoint 'API.Controllers.PostController.GetAll (API)' with route pattern 'api/v1/Post' is valid for the request path '/api/v1/Post'
+2025-08-03 18:44:13.370 -05:00 [DBG] Request matched endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.370 -05:00 [INF] Executing endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.370 -05:00 [INF] Route matched with {action = "GetAll", controller = "Post"}. Executing controller action with signature System.Linq.IQueryable`1[DataAccess.Data.Post] GetAll() on controller API.Controllers.PostController (API).
+2025-08-03 18:44:13.370 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:44:13.370 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:44:13.370 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:44:13.370 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:44:13.370 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:44:13.370 -05:00 [DBG] Executing controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.371 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:44:13.372 -05:00 [DBG] Executed controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.372 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:44:13.372 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:44:13.372 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:44:13.372 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:44:13.372 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:44:13.372 -05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Post, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:44:13.372 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:44:13.372 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:44:13.372 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.373 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.373 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:44:13.373 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.373 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.373 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.375 -05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.376 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.377 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.377 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.377 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.377 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.377 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.378 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.378 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.378 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.378 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.378 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.378 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.380 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.380 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 4ms reading results.
+2025-08-03 18:44:13.380 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.381 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:44:13.382 -05:00 [INF] Executed action API.Controllers.PostController.GetAll (API) in 11.3301ms
+2025-08-03 18:44:13.382 -05:00 [INF] Executed endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.384 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:44:13.384 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.384 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:44:13.384 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Post - 200 null application/json; charset=utf-8 15.8805ms
+2025-08-03 18:44:13.497 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5002/api/v1/Post - application/json 0
+2025-08-03 18:44:13.498 -05:00 [DBG] 1 candidate(s) found for the request path '/api/v1/Post'
+2025-08-03 18:44:13.498 -05:00 [DBG] Endpoint 'API.Controllers.PostController.GetAll (API)' with route pattern 'api/v1/Post' is valid for the request path '/api/v1/Post'
+2025-08-03 18:44:13.498 -05:00 [DBG] Request matched endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.498 -05:00 [INF] Executing endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.498 -05:00 [INF] Route matched with {action = "GetAll", controller = "Post"}. Executing controller action with signature System.Linq.IQueryable`1[DataAccess.Data.Post] GetAll() on controller API.Controllers.PostController (API).
+2025-08-03 18:44:13.498 -05:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-03 18:44:13.498 -05:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-03 18:44:13.498 -05:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-03 18:44:13.498 -05:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-03 18:44:13.499 -05:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-03 18:44:13.499 -05:00 [DBG] Executing controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.500 -05:00 [DBG] Entity Framework Core 9.0.7 initialized 'JujuTestContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.7' with options: EngineType=SqlServer 
+2025-08-03 18:44:13.500 -05:00 [DBG] Executed controller factory for controller API.Controllers.PostController (API)
+2025-08-03 18:44:13.500 -05:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-03 18:44:13.500 -05:00 [DBG] No information found on request to perform content negotiation.
+2025-08-03 18:44:13.500 -05:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-03 18:44:13.500 -05:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-03 18:44:13.500 -05:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-03 18:44:13.500 -05:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1[[DataAccess.Data.Post, DataAccess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-03 18:44:13.501 -05:00 [DBG] Creating DbConnection.
+2025-08-03 18:44:13.501 -05:00 [DBG] Created DbConnection. (0ms).
+2025-08-03 18:44:13.501 -05:00 [DBG] Opening connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.501 -05:00 [DBG] Opened connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.501 -05:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-03 18:44:13.501 -05:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.501 -05:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-08-03 18:44:13.501 -05:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.503 -05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PostId], [p].[Body], [p].[Category], [p].[CustomerId], [p].[Title], [p].[Type]
+FROM [Post] AS [p]
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.505 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.506 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.506 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.506 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.506 -05:00 [DBG] Context 'JujuTestContext' started tracking 'Post' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-03 18:44:13.507 -05:00 [DBG] Closing data reader to 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.507 -05:00 [DBG] A data reader for 'JujuTest' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 3ms reading results.
+2025-08-03 18:44:13.507 -05:00 [DBG] Closing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.507 -05:00 [DBG] Closed connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB' (0ms).
+2025-08-03 18:44:13.508 -05:00 [INF] Executed action API.Controllers.PostController.GetAll (API) in 9.2607ms
+2025-08-03 18:44:13.508 -05:00 [INF] Executed endpoint 'API.Controllers.PostController.GetAll (API)'
+2025-08-03 18:44:13.509 -05:00 [DBG] 'JujuTestContext' disposed.
+2025-08-03 18:44:13.509 -05:00 [DBG] Disposing connection to database 'JujuTest' on server '(localdb)\MSSQLLocalDB'.
+2025-08-03 18:44:13.509 -05:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2025-08-03 18:44:13.509 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5002/api/v1/Post - 200 null application/json; charset=utf-8 12.1492ms
