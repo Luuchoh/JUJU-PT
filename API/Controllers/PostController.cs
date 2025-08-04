@@ -31,9 +31,17 @@ namespace API.Controllers
         }
 
         [HttpGet]
-        public IQueryable<PostEntity> GetAll()
+        public IActionResult GetAll()
         {
-            return _postService.GetAll();
+            try
+            {
+                var posts = _postService.GetAll();
+                return Ok(posts);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Error al obtener los clientes: {ex.Message}");
+            }
         }
 
         [HttpPost]
@@ -41,10 +49,8 @@ namespace API.Controllers
         {
             try
             {
-                // Validate the request
                 ValidationResult validationResult = await _validator.ValidateAsync(entity);
                 
-                // Check if the customer exists
                 var customer = _customerService.GetById(entity.CustomerId);
                 if (customer == null)
                 {
@@ -59,13 +65,11 @@ namespace API.Controllers
                     }));
                 }
 
-                // Process the body text if needed
                 if (!string.IsNullOrEmpty(entity.Body) && entity.Body.Length > 200)
                 {
                     entity.Body = entity.Body[..97] + "...";
                 }
 
-                // Process category based on type
                 if (_validator is PostValidator postValidator)
                 {
                     entity.Category = postValidator.ProcessCategory(entity);
@@ -95,10 +99,8 @@ namespace API.Controllers
             {
                 try
                 {
-                    // Validar el post
                     var validationResult = await _validator.ValidateAsync(post);
                     
-                    // Verificar si el cliente existe
                     var customer = _customerService.GetById(post.CustomerId);
                     if (customer == null)
                     {
@@ -121,13 +123,11 @@ namespace API.Controllers
                         continue;
                     }
 
-                    // Procesar el cuerpo del post si es necesario
                     if (!string.IsNullOrEmpty(post.Body) && post.Body.Length > 200)
                     {
                         post.Body = post.Body[..97] + "...";
                     }
 
-                    // Procesar la categoría basada en el tipo
                     if (_validator is PostValidator postValidator)
                     {
                         post.Category = postValidator.ProcessCategory(post);
@@ -159,12 +159,24 @@ namespace API.Controllers
         }
 
         [HttpPut]
-        public IActionResult Update([FromBody] PostEntity entity)
+        public async Task<IActionResult> Update([FromBody] PostEntity post)
         {
             try
             {
+                
+                ValidationResult validationResult = await _validator.ValidateAsync(post);
+                
+                if (!string.IsNullOrEmpty(post.Body) && post.Body.Length > 200)
+                {
+                    post.Body = post.Body[..97] + "...";
+                }
+
+                if (_validator is PostValidator postValidator)
+                {
+                    post.Category = postValidator.ProcessCategory(post);
+                }
                 bool changed;
-                var updatedPost = _postService.Update(entity.PostId, entity, out changed);
+                var updatedPost = _postService.Update(post.PostId, post, out changed);
                 if (!changed)
                 {
                     return BadRequest(new { Message = "No se realizaron cambios en el post." });
@@ -178,15 +190,18 @@ namespace API.Controllers
         }
 
         [HttpDelete]
-        public IActionResult Delete([FromBody] PostEntity entity)
+        public IActionResult Delete([FromBody] PostEntity post)
         {
             try
             {
-                var deletedPost = _postService.Delete(entity);
-                if (deletedPost == null)
-                {
-                    return NotFound(new { Message = "El post no fue encontrado." });
-                }
+                if (post.PostId <= 0)
+                    return BadRequest("ID de publicación no válido");
+
+                var postToDelete = _postService.GetById(post.PostId);
+                if (postToDelete == null)
+                    return NotFound("Publicación no encontrado");
+
+                var deletedPost = _postService.Delete(postToDelete);
                 return Ok(new { Message = "Post eliminado exitosamente." });
             }
             catch (Exception ex)

@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\users\\luis.hernandez\\desktop\\pt\\juju\\projectapi\\api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\users\\luis.hernandez\\desktop\\pt\\juju\\projectapi\\api\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\users\\luis.hernandez\\desktop\\pt\\juju\\projectapi\\api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|c:\\users\\luis.hernandez\\desktop\\pt\\juju\\projectapi\\dataaccess\\data\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\data\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{177A1E25-6862-4408-9C9E-9D32EE8E9849}|Solution Items{177A1E25-6862-4408-9C9E-9D32EE8E9849}|C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\Instructions.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -22,17 +26,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Instructions.txt",
               "DocumentMoniker": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\Instructions.txt",
               "RelativeDocumentMoniker": "Instructions.txt",
               "ToolTip": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\Instructions.txt",
               "RelativeToolTip": "Instructions.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABUAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
               "WhenOpened": "2025-08-03T02:55:00.314Z",
               "IsPinned": true,
@@ -60,26 +64,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\DataAccess\\Data\\Post.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Data\\Post.cs",
+              "ToolTip": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\DataAccess\\Data\\Post.cs",
+              "RelativeToolTip": "DataAccess\\Data\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T00:19:21.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "PostController.cs",
               "DocumentMoniker": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\API\\Controllers\\PostController.cs",
               "RelativeDocumentMoniker": "API\\Controllers\\PostController.cs",
               "ToolTip": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\API\\Controllers\\PostController.cs",
               "RelativeToolTip": "API\\Controllers\\PostController.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAwwFIAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwFQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-03T02:50:26.776Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "CustomerController.cs",
               "DocumentMoniker": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\API\\Controllers\\CustomerController.cs",
               "RelativeDocumentMoniker": "API\\Controllers\\CustomerController.cs",
               "ToolTip": "C:\\Users\\luis.hernandez\\Desktop\\PT\\JUJU\\ProjectAPI\\API\\Controllers\\CustomerController.cs",
               "RelativeToolTip": "API\\Controllers\\CustomerController.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFgAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-03T01:57:13.345Z",
               "EditorCaption": ""

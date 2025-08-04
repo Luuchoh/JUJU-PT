@@ -2,7 +2,6 @@
 using Microsoft.AspNetCore.Mvc;
 using System;
 using System.Linq;
-using System.Threading.Tasks;
 using CustomerEntity = DataAccess.Data.Customer;
 using PostEntity = DataAccess.Data.Post;
 
@@ -36,14 +35,13 @@ namespace API.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> Create([FromBody] CustomerEntity customer)
+        public IActionResult Create([FromBody] CustomerEntity customer)
         {
             try
             {
                 if (customer == null)
                     return BadRequest("El cliente no puede ser nulo");
 
-                // Validar que el nombre no esté vacío
                 if (string.IsNullOrWhiteSpace(customer.Name))
                     return BadRequest("El nombre del cliente es requerido");
 
@@ -54,9 +52,8 @@ namespace API.Controllers
                 if (customerExists)
                     return Conflict($"Ya existe un cliente con el nombre: {customer.Name}");
 
-                // Asegurarse de que no se intente establecer el ID manualmente
                 customer.CustomerId = 0;
-                
+
                 var createdCustomer = _customerService.Create(customer);
                 return CreatedAtAction(nameof(GetAll), new { id = createdCustomer.CustomerId }, createdCustomer);
             }
@@ -66,15 +63,15 @@ namespace API.Controllers
             }
         }
 
-        [HttpPut("{id}")]
-        public IActionResult Update(int id, [FromBody] CustomerEntity customer)
+        [HttpPut]
+        public IActionResult Update([FromBody] CustomerEntity customer)
         {
             try
             {
-                if (customer == null || id != customer.CustomerId)
+                if (customer == null || customer.CustomerId <= 0)
                     return BadRequest("Datos del cliente no válidos");
 
-                var updatedCustomer = _customerService.Update(id, customer, out bool changed);
+                var updatedCustomer = _customerService.Update(customer.CustomerId, customer, out bool changed);
                 if (!changed)
                     return NotFound("Cliente no encontrado");
 
@@ -86,26 +83,27 @@ namespace API.Controllers
             }
         }
 
-        [HttpDelete("{id}")]
-        public IActionResult Delete(int id)
+        [HttpDelete]
+        public IActionResult Delete([FromBody] CustomerEntity Customer)
         {
             try
             {
-                var customer = _customerService.GetById(id);
-                if (customer == null)
+                if (Customer.CustomerId <= 0)
+                    return BadRequest("ID de cliente no válido");
+
+                var customerToDelete = _customerService.GetById(Customer.CustomerId);
+                if (customerToDelete == null)
                     return NotFound("Cliente no encontrado");
 
-                // Get all posts for this customer and delete them
-                var posts = _postService.GetAll().Where(p => p.CustomerId == id).ToList();
+                var posts = _postService.GetAll().Where(p => p.CustomerId == Customer.CustomerId).ToList();
                 foreach (var post in posts)
                 {
                     _postService.Delete(post);
                 }
                 
-                // Save changes after deleting all posts
                 _postService.SaveChanges();
 
-                var deletedCustomer = _customerService.Delete(customer);
+                var deletedCustomer = _customerService.Delete(customerToDelete);
                 return Ok(deletedCustomer);
             }
             catch (Exception ex)
