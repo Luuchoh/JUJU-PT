@@ -12,7 +12,7 @@ using System.Threading.Tasks;
 using FluentValidation;
 using API.Validators;
 
-namespace ProjectAPI.API
+namespace API
 {
     public class Startup
     {

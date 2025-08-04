@@ -7,7 +7,7 @@ using System.IO;
 using Microsoft.Extensions.DependencyInjection;
 using DataAccess.Data;
 
-namespace ProjectAPI.API
+namespace API
 {
     public class Program
     {
