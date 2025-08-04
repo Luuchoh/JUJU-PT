@@ -18,9 +18,8 @@ namespace Business
 
         #region Repository
 
-
         /// <summary>
-        /// Consulta todas las entidades
+        /// Queries all entities
         /// </summary>
         public virtual IQueryable<TEntity> GetAll()
         {
@@ -28,7 +27,7 @@ namespace Business
         }
 
         /// <summary>
-        /// Obtiene una entidad por su ID de forma asíncrona
+        /// Gets an entity by its ID asynchronously
         /// </summary>
         public virtual TEntity GetById(object id)
         {
@@ -36,10 +35,10 @@ namespace Business
         }
 
         /// <summary>
-        /// Crea un entidad (Guarda)
+        /// Creates a new entity (Saves)
         /// </summary>
-        /// <param name="entity"></param>
-        /// <returns></returns>
+        /// <param name="entity">The entity to create</param>
+        /// <returns>The created entity</returns>
         public virtual TEntity Create(TEntity entity)
         {
 
@@ -48,12 +47,12 @@ namespace Business
 
 
         /// <summary>
-        /// Actualiza la entidad (GUARDA)
+        /// Updates an entity (Saves)
         /// </summary>
-        /// <param name="editedEntity">Entidad editada</param>
-        /// <param name="originalEntity">Entidad Original sin cambios</param>
-        /// <param name="changed">Indica si se modifico la entidad</param>
-        /// <returns></returns>
+        /// <param name="editedEntity">Edited entity</param>
+        /// <param name="originalEntity">Original unmodified entity</param>
+        /// <param name="changed">Indicates if the entity was modified</param>
+        /// <returns>The updated entity</returns>
         public virtual TEntity Update(object id, TEntity editedEntity, out bool changed)
         {
             TEntity originalEntity = _BaseModel.FindById(id);
@@ -62,17 +61,17 @@ namespace Business
 
 
         /// <summary>
-        /// Elimina una entidad (Guarda)
+        /// Deletes an entity (Saves)
         /// </summary>
-        /// <param name="entity"></param>
-        /// <returns></returns>
+        /// <param name="entity">The entity to delete</param>
+        /// <returns>The deleted entity</returns>
         public virtual TEntity Delete(TEntity entity)
         {
             return _BaseModel.Delete(entity);
         }
 
         /// <summary>
-        /// Guardar cambios
+        /// Saves all changes
         /// </summary>
         public virtual void SaveChanges()
         {
