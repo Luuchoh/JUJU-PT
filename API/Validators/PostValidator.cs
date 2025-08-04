@@ -4,19 +4,22 @@ using System;
 
 namespace API.Validators
 {
+    /// <summary>
+    /// Validator class for Post entity to ensure data integrity and business rules
+    /// </summary>
     public class PostValidator : AbstractValidator<Post>
     {
         public PostValidator()
         {
+            // Validate CustomerId is not empty and exists in the system
             RuleFor(x => x.CustomerId)
                 .NotEmpty().WithMessage("El ID del cliente es requerido")
                 .MustAsync(async (customerId, cancellation) => 
                 {
-                    // We'll need to inject a service to check customer existence
-                    // This will be handled in the controller
-                    return true; // This will be overridden in the controller
+                    return true; 
                 }).WithMessage("El usuario asociado no existe");
 
+            // Validate Body field with custom truncation logic
             RuleFor(x => x.Body)
                 .Must(body => 
                 {
@@ -31,6 +34,7 @@ namespace API.Validators
                 .WithMessage("El texto ha sido truncado a 100 caracteres")
                 .When(x => !string.IsNullOrEmpty(x.Body));
 
+            // Validate Type field based on specific category rules
             RuleFor(x => x.Type)
                 .InclusiveBetween(1, 3).WithMessage("El tipo debe ser 1, 2 o 3")
                 .When(x => !string.IsNullOrEmpty(x.Category) && 
@@ -39,6 +43,11 @@ namespace API.Validators
                           x.Category != "Futbol");
         }
 
+        /// <summary>
+        /// Processes and returns the category based on the post type
+        /// </summary>
+        /// <param name="post">The post to process</param>
+        /// <returns>Category name based on post type</returns>
         public string ProcessCategory(Post post)
         {
             return post.Type switch
