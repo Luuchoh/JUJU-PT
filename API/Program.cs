@@ -13,7 +13,7 @@ namespace ProjectAPI.API
     {
         public static void Main(string[] args)
         {
-            // Configuración básica de Serilog para consola
+            // Basic Serilog configuration for console
             Log.Logger = new LoggerConfiguration()
                 .MinimumLevel.Debug()
                 .WriteTo.Console()
@@ -25,7 +25,7 @@ namespace ProjectAPI.API
                 Log.Information("Iniciando la aplicación...");
                 var host = CreateHostBuilder(args).Build();
                 
-                // Verificar la base de datos
+                // Check database
                 using (var scope = host.Services.CreateScope())
                 {
                     var services = scope.ServiceProvider;

@@ -25,7 +25,7 @@ namespace ProjectAPI.API
 
         public void ConfigureServices(IServiceCollection services)
         {
-            // Configuración de CORS
+            // CORS configuration
             services.AddCors(options =>
             {
                 options.AddDefaultPolicy(builder =>
@@ -36,22 +36,20 @@ namespace ProjectAPI.API
                 });
             });
 
-            // Configuración de la base de datos
+            // Database configuration
             services.AddDbContext<JujuTestContext>(options =>
                 options.UseSqlServer(Configuration.GetConnectionString("Development")));
 
-            // Registrar servicios de negocio
+            // Register business services
             services.AddScoped<BaseService<Customer>, BaseService<Customer>>();
             services.AddScoped<BaseModel<Customer>, BaseModel<Customer>>();
             services.AddScoped<BaseService<Post>, BaseService<Post>>();
             services.AddScoped<BaseModel<Post>, BaseModel<Post>>();
 
-            
-
-            // Registrar validadores
+            // Register validators
             services.AddScoped<IValidator<Post>, PostValidator>();
 
-            // Configuración de Swagger
+            // Swagger configuration
             services.AddSwaggerGen(c =>
             {
                 c.SwaggerDoc("v1", new OpenApiInfo { Title = "Juju API", Version = "v1" });
@@ -80,7 +78,7 @@ namespace ProjectAPI.API
 
             app.UseRouting();
             
-            // Usar CORS
+            // Use CORS
             app.UseCors();
 
             app.UseAuthorization();
@@ -89,7 +87,7 @@ namespace ProjectAPI.API
             {
                 endpoints.MapControllers();
                 
-                // Ruta por defecto a Swagger
+                // Default route to Swagger
                 endpoints.MapGet("/", async context =>
                 {
                     context.Response.Redirect("/swagger");
